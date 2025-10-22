@@ -1,11 +1,11 @@
-# 📱 Mobile Sales Performance Dashboard
+# Mobile Sales Performance Dashboard
 
 This Power BI project provides a detailed analysis of **mobile phone sales performance** across various brands, models, and regions.  
 It highlights revenue trends, profit margins, and customer preferences to support data-driven business decisions.
 
 ---
 
-## 🚀 Project Overview
+## Project Overview
 The **Mobile Sales Performance Dashboard** helps visualize and understand key performance indicators in the mobile industry.  
 It enables decision-makers to monitor:
 - Sales performance by brand, category, and model  
@@ -17,7 +17,7 @@ The dashboard is interactive, offering filters and slicers for easy exploration 
 
 ---
 
-## 📂 Dataset Information
+## Dataset Information
 The dataset used for this dashboard includes the following fields:
 - **Product ID / Model Name**  
 - **Brand**  
@@ -31,7 +31,7 @@ The dataset used for this dashboard includes the following fields:
 
 ---
 
-## 🧠 Key Insights
+## Key Insights
 - Identified the **top-performing brands** contributing the most to total revenue.  
 - Found that **premium mobile categories** generate higher profits despite lower sales volume.  
 - Visualized **regional sales distribution**, identifying zones with potential market gaps.  
@@ -39,7 +39,7 @@ The dataset used for this dashboard includes the following fields:
 
 ---
 
-## 📈 Tools & Technologies
+## Tools & Technologies
 - **Power BI Desktop**  
 - **Power Query** for data cleaning and transformation  
 - **DAX (Data Analysis Expressions)** for KPIs and calculations  
@@ -47,26 +47,26 @@ The dataset used for this dashboard includes the following fields:
 
 ---
 
-## 📸 Dashboard Preview 
+## Dashboard Preview 
 ![Mobile Sales Dashboard Overview](Snapshot_of_Dashboard.png)
 
 
 ---
 
-## 🧰 How to Use
+## How to Use
 1. Download the `.pbix` file from this repository.  
 2. Open it using **Power BI Desktop**.  
 3. Explore, filter, and interact with the visualizations to uncover insights.  
 
 ---
 
-## 🏁 Conclusion
+## Conclusion
 The Mobile Sales Performance Dashboard helps visualize sales data effectively, offering actionable insights for optimizing marketing and distribution strategies.
 It serves as a valuable tool for understanding trends and identifying growth opportunities in the mobile market.
 
 ---
 
-## 👩‍💻 Author
+## Author
 **GS THENDAARNIKA**  
 
 
